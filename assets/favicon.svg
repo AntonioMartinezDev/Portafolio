@@ -5,7 +5,7 @@
       <stop offset="1" stop-color="#5A9FFF"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="18" fill="#05070D"/>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="url(#g)" stroke-width="2" opacity=".8"/>
-  <path d="M16 45 26.5 19h3.2L40 45h-7.4l-1.8-4.8H24l-1.8 4.8H16Zm9.2-10.7h4.9L27.9 27l-2.7 7.3ZM43 19h5v26h-5z" fill="url(#g)"/>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M10 46 22 18h4l12 28h-7l-2-6H19l-2 6H10Zm11-12h6l-3-8-3 8Z"/>
+  <path fill="#FFFFFF" d="M40 46V18h6l4 12 4-12h6v28h-6V29l-4 10-4-10v17h-6Z"/>
 </svg>
